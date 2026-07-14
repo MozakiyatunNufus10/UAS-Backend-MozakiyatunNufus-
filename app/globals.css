@@ -1,0 +1,16 @@
+@media print {
+
+    button,
+    a {
+        display: none !important;
+    }
+
+    body {
+        background: white !important;
+    }
+}
+
+input[type="date"]:focus {
+    border-color: #10b981 !important;
+    box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.15);
+}
