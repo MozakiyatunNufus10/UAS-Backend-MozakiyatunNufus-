@@ -1,0 +1,19 @@
+{
+    "name": "toko-emas-nextjs",
+    "version": "1.0.0",
+    "private": true,
+    "scripts": {
+        "dev": "next dev -p 4001",
+        "build": "next build",
+        "start": "next start -p 4001"
+    },
+    "dependencies": {
+        "bcryptjs": "^3.0.3",
+        "jsonwebtoken": "^9.0.3",
+        "mongodb": "^7.2.0",
+        "mongoose": "^9.6.0",
+        "next": "14.2.3",
+        "react": "18.2.0",
+        "react-dom": "18.2.0"
+    }
+}
